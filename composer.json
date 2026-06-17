@@ -1,0 +1,27 @@
+{
+    "name": "osoobe/dubizzle",
+    "type": "library",
+    "description": "Dubizzle for PHP",
+    "keywords": ["dubizzle","screen scraper","php"],
+    "homepage": "https://github.com/Osoobe/dubizzle-php",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Oshane Bailey",
+            "homepage": "https://github.com/b4oshany/",
+            "role": "Creator"
+        }
+    ],
+    "require": {
+        "php": ">=5.3.0",
+        "paquettg/php-html-parser": "1.6.4",
+        "php-curl-class/php-curl-class": "^4.6",
+        "ezyang/htmlpurifier": "^4.7"
+    },
+    "autoload": {
+        "psr-4": {"Dubizzle\\": "src/Dubizzle"}
+    },
+    "autoload-dev": {
+        "psr-4": {"Dubizzle\\": "src/Dubizzle"}
+    }
+}
